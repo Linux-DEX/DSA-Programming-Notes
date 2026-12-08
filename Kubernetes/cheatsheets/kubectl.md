@@ -11,7 +11,7 @@ status: draft
 
 ## 1. Summary
 
-One page of the most used `kubectl` commands. Commands that change the cluster are marked. Every command works with Kubernetes 1.31.
+One page of the most used `kubectl` commands. Commands that change the cluster are marked. Every command works with Kubernetes 1.31. For every command and every flag, see [`kubectl-full-reference.md`](kubectl-full-reference.md).
 
 ## 2. Why it matters
 
@@ -128,6 +128,7 @@ kubectl get endpointslices -l kubernetes.io/service-name=web
 
 ## 11. Related topics
 
+- [`kubectl` full command reference](kubectl-full-reference.md)
 - [`kubectl` essentials](../08-operations/01-kubectl-essentials.md)
 - [Troubleshooting](../08-operations/03-troubleshooting.md)
 - [YAML snippets](yaml-snippets.md)

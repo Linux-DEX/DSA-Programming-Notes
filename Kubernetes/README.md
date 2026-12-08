@@ -116,6 +116,7 @@ Read `cheatsheets/` and `glossary.md` at the same time as the sections.
 ## Reference
 
 - [`kubectl` cheat sheet](cheatsheets/kubectl.md)
+- [`kubectl` full command reference](cheatsheets/kubectl-full-reference.md)
 - [YAML snippets](cheatsheets/yaml-snippets.md)
 - [Glossary](glossary.md)
 - [Note template](templates/note-template.md)
