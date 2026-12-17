@@ -12,10 +12,6 @@
 
 ![selection sort](./img/selectionSort.png)
 
-**Code**
-
-- [java](./../JAVA-DSA/SelectionSort.java)
-- [python](./../Python-DSA/SelectionSort.py)
 
 **Time Complexity**
 
@@ -34,10 +30,6 @@
 
 ![Bubble sort](./img/bubblesort.png)
 
-**Code**
-
-- [java](./../JAVA-DSA/BubbleSort.java)
-- [python](./../Python-DSA/BubbleSort.py)
 
 **Time Complexity**
 
@@ -56,10 +48,6 @@
 
 ![Insertion Sort](./img/insertionsort.png)
 
-**Code**
-
-- [java](./../JAVA-DSA/InsertionSort.java)
-- [python](./../Python-DSA/InsertionSort.py)
 
 **Time Complexity**
 
@@ -74,10 +62,6 @@
 
 ![Merge Sort](./img/mergesort.png)
 
-**Code**
-
-- [java](./../JAVA-DSA/MergeSort.java)
-- [python](./../Python-DSA/MergeSort.py)
 
 **Time Complexity**
 
@@ -94,10 +78,7 @@
 
 ![Quick Sort](./img/quicksort.png)
 
-**Code**
 
-- [java](../JAVA-DSA/QuickSort.java)
-- [python](../Python-DSA/QuickSort.py)
 
 **Time Complexity**
 

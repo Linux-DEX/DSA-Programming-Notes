@@ -100,8 +100,6 @@ A recursion tree is **a graphical representation that illustrates the execution 
 
 problem link
 
-- [java](./../JAVA-DSA/Recursion.java)
-- [python](./../Python-DSA/Recursion.py)
 
 ## Parameterised and functional recursion
 
