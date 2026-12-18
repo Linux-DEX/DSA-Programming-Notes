@@ -25,6 +25,7 @@ func main() {
   intSlice = append(intSlice, intSlice2...)
   fmt.Println("\n",intSlice)
 
-  var intSlice3 []int32 = make(int32[], 3, 8) // 8 is the capacity, and 3 is lenght of slice
+  var intSlice3 []int32 = make([]int32, 3, 8) // 8 is the capacity, and 3 is length of slice
+  fmt.Println(intSlice3)
 }
 

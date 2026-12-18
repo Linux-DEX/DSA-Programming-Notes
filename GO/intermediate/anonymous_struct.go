@@ -1,28 +1,34 @@
+// anonymous_struct.go
+// Anonymous (embedded) structs and fields.
+
 package main
+
 import "fmt"
 
-// Student struct with an anonymous structure and fields
+type Details struct {
+	Name       string
+	Enrollment int
+}
+
 type Student struct {
-    struct {    // Anonymous inner structure for personal details
-        name string
-        enrollment int
-    }
-    GPA float64  // Standard field
+	Details // embedded (anonymous) field
+	GPA     float64
 }
 
 func main() {
-    student := Student{
-        struct {
-            name string
-            enrollment int
-        }{
-            name: "A",
-            enrollment: 12345,
-        },
-        GPA: 3.8,
-    }
-    fmt.Println("Name:", student.name)
-    fmt.Println("Enrollment:", student.enrollment)
-    fmt.Println("GPA:", student.GPA)
-}
+	student := Student{
+		Details: Details{Name: "A", Enrollment: 12345},
+		GPA:     3.8,
+	}
+	// Promoted fields.
+	fmt.Println("Name:", student.Name)
+	fmt.Println("Enrollment:", student.Enrollment)
+	fmt.Println("GPA:", student.GPA)
 
+	// Anonymous struct literal (no type name).
+	point := struct {
+		X int
+		Y int
+	}{X: 1, Y: 2}
+	fmt.Println("point:", point)
+}
